@@ -9,4 +9,4 @@ pillow>=13.0.0
 safetensors==0.4.5
 torch==2.13.0
 tqdm==4.66.5
-transformers==5.10.0
+transformers==5.25.0
